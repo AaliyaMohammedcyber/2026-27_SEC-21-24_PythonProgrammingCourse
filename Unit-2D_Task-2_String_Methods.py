@@ -1,0 +1,11 @@
+string_var="ALiya Mohammed"
+print(string_var.upper())
+print(string_var.lower())
+print(string_var.title())
+print(string_var.strip())
+print(string_var.split())
+print(string_var.join(["ALiya" , "Mohammed"]))
+print(string_var.replace,"ALiya" "fathima")
+print(string_var.find)
+print(string_var.isupper())
+print(string_var.islower())
