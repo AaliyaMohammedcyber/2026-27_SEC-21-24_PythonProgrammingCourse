@@ -1,0 +1,15 @@
+#List Operations
+data_list = ["apple","banana","mango","mango"]
+print(data_list)
+inserting = data_list.insert(2,"cherry")
+print(data_list)
+appending = data_list.append("FAAA")
+print(data_list)
+#print(data_list)
+data_list.sort()
+print("sorted list", data_list)
+print(data_list)
+reverseing = data_list.reverse()
+print(data_list)
+poping = data_list.pop(0)
+print(data_list)
